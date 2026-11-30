@@ -365,5 +365,152 @@
       "reason": "两半球跨接同一对等势球面，分担电荷而共享电势差。"
     },
     "figure": "figures/parallel-sphere.svg"
+  },
+  {
+    "id": "3.2-2",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.2 · 作业六配套材料",
+    "title": "两次端电压测量求电动势与内阻",
+    "tags": [
+      "电动势",
+      "内阻",
+      "端电压"
+    ],
+    "prompt": "电池接 $10.0\\,\\Omega$ 负载时端电压为 $8.0\\,\\mathrm V$，改接 $5.0\\,\\Omega$ 时为 $6.0\\,\\mathrm V$。设电动势和内阻在两次测量中保持不变，求 $\\mathcal E$ 与 $r$。",
+    "check": "输入电池电动势的数值，单位 V。",
+    "expected": "12",
+    "result": "$\\mathcal E=12.0\\,\\mathrm V$，$r=5.0\\,\\Omega$。",
+    "judgment": {
+      "correct": "放电时 $U=\\mathcal E-Ir$，电动势由两次实验联立求出。",
+      "incorrect": "放电时负载端电压总等于电池的电动势。",
+      "reason": "内阻中有电压降，外电压随负载电流变化。"
+    },
+    "figure": "figures/circuit-3.2-2.svg"
+  },
+  {
+    "id": "3.3-21",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.3 · 作业六配套材料",
+    "title": "双电池回路的节点电势与反接",
+    "tags": [
+      "闭合回路",
+      "节点电势",
+      "充放电"
+    ],
+    "prompt": "按图连接双电池回路：$\\mathcal E_1=24\\,\\mathrm V,r_1=2\\,\\Omega,\\mathcal E_2=6\\,\\mathrm V,r_2=1\\,\\Omega$；$R_1=2\\,\\Omega,R_2=1\\,\\Omega,R_3=3\\,\\Omega$。以图示接地点为零电势，求电流、$a,b,c,d$ 点电势及两个电池正极减负极的端电压；再将电池 2 反接，重复计算。",
+    "check": "输入原接法中电池 2 正极减负极的端电压数值，单位 V。",
+    "expected": "8",
+    "result": "原接法：$I=2\\,\\mathrm A$（逆时针），$(\\varphi_a,\\varphi_b,\\varphi_c,\\varphi_d)=(4,-16,-10,-2)\\,\\mathrm V$，$U_{ab}=20\\,\\mathrm V,U_{dc}=8\\,\\mathrm V$。反接：$I'=10/3\\,\\mathrm A$（逆时针），节点电势依次为 $(20/3,-32/3,-2/3,-10/3)\\,\\mathrm V$，$U'_{ab}=52/3\\,\\mathrm V,U'_{cd}=8/3\\,\\mathrm V$。",
+    "judgment": {
+      "correct": "原接法中电池 2 充电，正极减负极的端电压为 $\\mathcal E_2+Ir_2$。",
+      "incorrect": "原接法中电池 2 的端电压为 $\\mathcal E_2-Ir_2$。",
+      "reason": "电流流入电池 2 的正极 d，故原接法为充电；反接后才为放电。"
+    },
+    "figure": "figures/circuit-3.3-21.svg"
+  },
+  {
+    "id": "3.3-22",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.3 · 作业六配套材料",
+    "title": "开路端点与电势差",
+    "tags": [
+      "开路",
+      "节点电势",
+      "电势差"
+    ],
+    "prompt": "图中三个理想电源满足 $\\mathcal E_1=12\\,\\mathrm V$、$\\mathcal E_2=\\mathcal E_3=6\\,\\mathrm V$，三个电阻均为 $3\\,\\Omega$。端点 $a$ 保持开路，求 $U_{ab},U_{ac},U_{bc}$，约定 $U_{xy}=\\varphi_x-\\varphi_y$。",
+    "check": "输入 Uac 的有符号数值，单位 V。",
+    "expected": "-12",
+    "result": "$U_{ab}=-3\\,\\mathrm V$，$U_{ac}=-12\\,\\mathrm V$，$U_{bc}=-9\\,\\mathrm V$。",
+    "judgment": {
+      "correct": "开路支路电流为零，$R_3$ 上电压降为零。",
+      "incorrect": "开路端点 a 的电势必为零。",
+      "reason": "零电流只使电阻压降为零，电源仍可使开路端具有非零电势。"
+    },
+    "figure": "figures/circuit-3.3-22.svg"
+  },
+  {
+    "id": "3.4-1",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.4 · 作业六配套材料",
+    "title": "两电源节点法求电阻电流",
+    "tags": [
+      "节点电势",
+      "基尔霍夫定律",
+      "电源极性"
+    ],
+    "prompt": "图示电路中 $\\mathcal E_1=1.5\\,\\mathrm V,\\mathcal E_2=1.0\\,\\mathrm V$，$R_1=50\\,\\Omega,R_2=80\\,\\Omega,R=10\\,\\Omega$，电源内阻忽略。两电源的长极板均在上方。求通过中央电阻 $R$ 的电流大小与方向。",
+    "check": "输入中央电阻向下电流的精确分数，单位 A，写成 17/530。",
+    "expected": "17/530",
+    "result": "$V=17/53\\,\\mathrm V$，$I_R=17/530\\,\\mathrm A\\simeq32.1\\,\\mathrm{mA}$，由上方节点流向下方公共导线。",
+    "judgment": {
+      "correct": "以底边为零电势，两电源上端分别为 $+1.5\\,\\mathrm V$ 和 $+1.0\\,\\mathrm V$。",
+      "incorrect": "以底边为零电势，右侧电源上端为 $-1.0\\,\\mathrm V$。",
+      "reason": "原题图中两电源上方均为长极板，长极板为正极。"
+    },
+    "figure": "figures/circuit-3.4-1.svg"
+  },
+  {
+    "id": "3.4-2",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.4 · 作业六配套材料",
+    "title": "三支路并联电源端电压",
+    "tags": [
+      "并联支路",
+      "基尔霍夫定律",
+      "电势差"
+    ],
+    "prompt": "三条支路连接在 $a,b$ 之间。$\\mathcal E_1=3.0\\,\\mathrm V,\\mathcal E_2=1.5\\,\\mathrm V,\\mathcal E_3=2.2\\,\\mathrm V$，支路总电阻（已含内阻）分别为 $1.5,2.0,1.4\\,\\Omega$。电源 1、2 的正极朝向 b，电源 3 的正极朝向 a。求 $U_{ab}$。",
+    "check": "输入 Uab 的精确分数，单位 V，写成 -99/158。",
+    "expected": "-99/158",
+    "result": "$U_{ab}=-99/158\\,\\mathrm V\\simeq-0.627\\,\\mathrm V$。以 a 到 b 为正，三支路电流分别为 $125/79,69/158,-319/158\\,\\mathrm A$。",
+    "judgment": {
+      "correct": "统一取 a 到 b 为正，三支路电流的代数和为零。",
+      "incorrect": "三个并联电源的端电压等于电动势的算术平均。",
+      "reason": "节点方程按各支路电阻和电源极性加权，不能直接取电动势的算术平均。"
+    },
+    "figure": "figures/circuit-3.4-2.svg"
+  },
+  {
+    "id": "3.4-3",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.4 · 作业六配套材料",
+    "title": "开路电压与短路支路电流",
+    "tags": [
+      "开路",
+      "短路",
+      "基尔霍夫定律"
+    ],
+    "prompt": "图中 $\\mathcal E_1=12\\,\\mathrm V,\\mathcal E_2=9\\,\\mathrm V,\\mathcal E_3=8\\,\\mathrm V$，三个内阻均为 $1\\,\\Omega$；$R_1=R_3=R_4=R_5=2\\,\\Omega,R_2=3\\,\\Omega$。三个电源的正极均在左。求 a、b 断开时的 $U_{ab}$；再求 a、b 短接时流经电源 2 的电流及方向。",
+    "check": "输入短接后电源 2 由左向右电流的精确分数，单位 A，写成 2/13。",
+    "expected": "2/13",
+    "result": "开路：$U_{ab}=1.0\\,\\mathrm V$。短路：$I_2=2/13\\,\\mathrm A\\simeq0.154\\,\\mathrm A$，由 b 向右，电源 2 充电。",
+    "judgment": {
+      "correct": "a、b 短接后可合并为同一节点，中间支路仍有电流。",
+      "incorrect": "a、b 短接后中间支路电流必为零。",
+      "reason": "短接只使 a、b 等电势，中间支路还包含电源和电阻，其电流由全电路共同决定。"
+    },
+    "figure": "figures/circuit-3.4-3.svg"
+  },
+  {
+    "id": "3.4-4",
+    "categoryId": "3",
+    "sourcePage": "第三章 §3.4 · 作业六配套材料",
+    "title": "并联电源等效与输出功率",
+    "tags": [
+      "等效电源",
+      "电源功率",
+      "内阻"
+    ],
+    "prompt": "图中 $\\mathcal E_1=1.0\\,\\mathrm V,\\mathcal E_2=2.0\\,\\mathrm V,\\mathcal E_3=3.0\\,\\mathrm V$，三个内阻均为 $1.0\\,\\Omega$，$R_1=1.0\\,\\Omega,R_2=3.0\\,\\Omega$。电源 1、2 正极朝左，电源 3 正极朝右。求流经电源 3 的电流、$R_2$ 耗散功率和电源 3 对外输出功率。",
+    "check": "输入电源 3 对外输出功率的精确分数，单位 W，写成 38/49。",
+    "expected": "38/49",
+    "result": "$I_3=2/7\\,\\mathrm A$（电源内部由左向右），$P_{R_2}=12/49\\,\\mathrm W$，$P_{3,\\mathrm{out}}=38/49\\,\\mathrm W$。",
+    "judgment": {
+      "correct": "电源对外供给功率为 $UI=(\\mathcal E-Ir)I$。",
+      "incorrect": "电源对外供给功率总等于 $\\mathcal E I$。",
+      "reason": "电动势功率还包含内阻热损耗，对外输出功率需扣除该损耗。"
+    },
+    "figure": "figures/circuit-3.4-4.svg"
   }
 ]

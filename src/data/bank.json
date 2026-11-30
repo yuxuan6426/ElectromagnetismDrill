@@ -1,5 +1,5 @@
 {
-  "bankVersion": 1,
+  "bankVersion": 2,
   "categories": [
     {
       "id": "1.2",
@@ -20,9 +20,13 @@
     {
       "id": "2.3",
       "name": "作业五 · 电介质"
+    },
+    {
+      "id": "3",
+      "name": "作业六 · 恒定电流与电路"
     }
   ],
-  "rules": "## 电磁学书写约定\n\n全站采用 SI 制。先注明坐标与方向，再列定律，最后写出有符号结果、单位和适用条件。\n\n- 电场、电位移、极化强度和方向单位矢量用上标箭头，例如 $\\vec{E}$、$\\vec{D}$、$\\vec{P}$、$\\vec{e}_r$。$E_r$、$|\\vec{E}|$、电势和通量为标量。\n\n- $\\varepsilon_0$ 为真空介电常量，$\\varepsilon$ 为相对介电常量。介质表面的极化面电荷密度按该介质的外法向取 $\\vec{P}\\cdot\\vec{n}$。\n\n- 输入速刷只核对该题指定的写法。等价表达式与完整推导可对照解答自评。",
+  "rules": "## 电磁学书写约定\n\n全站采用 SI 制。先注明坐标与方向，再列定律，最后写出有符号结果、单位和适用条件。\n\n- 电场、电位移、极化强度和方向单位矢量用上标箭头，例如 $\\vec{E}$、$\\vec{D}$、$\\vec{P}$、$\\vec{e}_r$。$E_r$、$|\\vec{E}|$、电势和通量为标量。\n\n- $\\varepsilon_0$ 为真空介电常量，$\\varepsilon$ 为相对介电常量。介质表面的极化面电荷密度按该介质的外法向取 $\\vec{P}\\cdot\\vec{n}$。\n\n- 输入速刷只核对该题指定的写法。等价表达式与完整推导可对照解答自评。\n\n- 电势差约定为 $U_{ab}=\u000barphi_a-\u000barphi_b$。电源符号的长极板是正极；正极减负极的端电压在放电时为 $\\mathcal E-Ir$，充电时为 $\\mathcal E+Ir$。先设定支路电流参考方向，再按结果正负判断实际方向。",
   "questions": [
     {
       "id": "1.2-5",
@@ -616,6 +620,230 @@
           "id": "common",
           "revision": 1,
           "solution": "### 已知与求解\n\n同心球形电容器的内、外边界半径为 $R_1,R_2$。经过球心的平面将间隙分成两个半球，一侧填相对介电常量 $\\varepsilon$ 的均匀介质，另一侧为空气。求电容。\n\n### 依据\n\n径向电场满足同心等势面和介质界面条件，两半球承受同一电势差，电荷相加。\n\n### 推导\n\n介质与空气的分界面是经过球心的平面。球对称电场沿径向，而径向场线位于该分界平面内，故电场与分界面相切。由静电场切向场强连续条件，两半空间在同一半径处具有相同的径向场强大小 $E(\\rho)$。\n\n取半径为 $\\rho$ 的球形高斯面。其介质半球面积为 $2\\pi\\rho^2$，空气半球面积也为 $2\\pi\\rho^2$。由电位移高斯定理：\n\n$$\n\\begin{aligned}\nQ&=\\oint_S\\vec{D}\\cdot\\mathrm d\\vec{S}\\\\\n&=2\\pi\\rho^2(\\varepsilon\\varepsilon_0E)\n+2\\pi\\rho^2(\\varepsilon_0E)\\\\\n&=2\\pi\\rho^2\\varepsilon_0(\\varepsilon+1)E.\n\\end{aligned}\n$$\n\n因此两半空间中的径向场强大小相同，且\n\n$$\n\\boxed{\\vec{E}(\\rho)=\\frac{Q}\n{2\\pi\\varepsilon_0(\\varepsilon+1)\\rho^3}\\vec{\\rho}},\\qquad\nE(\\rho)=\\frac{Q}{2\\pi\\varepsilon_0(\\varepsilon+1)\\rho^2}.\n$$\n\n内、外球之间的电势差为\n\n$$\n\\begin{aligned}\nU&=\\int_{R_1}^{R_2}E(\\rho)\\,\\mathrm d\\rho\\\\\n&=\\frac{Q}{2\\pi\\varepsilon_0(\\varepsilon+1)}\n\\left(\\frac1{R_1}-\\frac1{R_2}\\right).\n\\end{aligned}\n$$\n\n由 $C=Q/U$，得到\n\n$$\n\\boxed{C=\\frac{2\\pi(\\varepsilon+1)\\varepsilon_0R_1R_2}\n{R_2-R_1}}.\n$$\n\n也可将两个半球区域分别看作半个球形电容器：介质半球与真空半球承受相同电势差，故二者并联，电容相加。\n\n### 结果\n\n$C=2\\pi\\varepsilon_0(1+\\varepsilon)R_1R_2/(R_2-R_1)$。\n\n### 阅卷要点\n\n核对界面切向场连续，分别计算两半球的通量，检查 $\\varepsilon=1$ 时恢复真空公式。"
+        }
+      ]
+    },
+    {
+      "id": "3.2-2",
+      "title": "两次端电压测量求电动势与内阻",
+      "tags": [
+        "电动势",
+        "内阻",
+        "端电压"
+      ],
+      "prompt": "电池接 $10.0\\,\\Omega$ 负载时端电压为 $8.0\\,\\mathrm V$，改接 $5.0\\,\\Omega$ 时为 $6.0\\,\\mathrm V$。设电动势和内阻在两次测量中保持不变，求 $\\mathcal E$ 与 $r$。",
+      "check": "输入电池电动势的数值，单位 V。",
+      "expected": "12",
+      "result": "$\\mathcal E=12.0\\,\\mathrm V$，$r=5.0\\,\\Omega$。",
+      "judgment": {
+        "correct": "放电时 $U=\\mathcal E-Ir$，电动势由两次实验联立求出。",
+        "incorrect": "放电时负载端电压总等于电池的电动势。",
+        "reason": "内阻中有电压降，外电压随负载电流变化。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.2-2.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.2 · 作业六配套材料",
+        "identity": "34ba51e3c7d4da1aac59ff4671c3074cc94d132eacfeeebfbe34a76f7ca9350d"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n电池接 $10.0\\,\\Omega$ 负载时端电压为 $8.0\\,\\mathrm V$，改接 $5.0\\,\\Omega$ 时为 $6.0\\,\\mathrm V$。设电动势和内阻在两次测量中保持不变，求 $\\mathcal E$ 与 $r$。\n\n### 依据\n\n使用 $I=U/R$ 和放电端电压关系 $\\mathcal E=U+Ir$，对同一电池列两组方程。\n\n### 推导\n\n电池接外电阻时处于放电状态，端电压满足\n\n$$\nU=IR,\\qquad U=\\mathcal E-Ir.\n$$\n\n第一次接入 $R_1=10.0\\ \\Omega$ 时，\n\n$$\nI_1=\\frac{U_1}{R_1}=\\frac{8.0}{10.0}=0.80\\ \\mathrm A,\n$$\n\n故\n\n$$\n\\mathcal E=U_1+I_1r=8.0+0.80r. \\tag{1}\n$$\n\n第二次接入 $R_2=5.0\\ \\Omega$ 时，\n\n$$\nI_2=\\frac{U_2}{R_2}=\\frac{6.0}{5.0}=1.20\\ \\mathrm A,\n$$\n\n故\n\n$$\n\\mathcal E=U_2+I_2r=6.0+1.20r. \\tag{2}\n$$\n\n联立（1）、（2）式：\n\n$$\n8.0+0.80r=6.0+1.20r,\n$$\n\n$$\nr=5.0\\ \\Omega,\\qquad \\mathcal E=8.0+0.80\\times5.0=12.0\\ \\mathrm V.\n$$\n\n**答案：** $\\boxed{\\mathcal E=12.0\\ \\mathrm V,\\quad r=5.0\\ \\Omega}$。\n\n### 结果\n\n$\\mathcal E=12.0\\,\\mathrm V$，$r=5.0\\,\\Omega$。\n\n### 阅卷要点\n\n两次实验中先由端电压和外电阻求电流，再分别写出放电端电压关系；不能把端电压直接当作电动势。"
+        }
+      ]
+    },
+    {
+      "id": "3.3-21",
+      "title": "双电池回路的节点电势与反接",
+      "tags": [
+        "闭合回路",
+        "节点电势",
+        "充放电"
+      ],
+      "prompt": "按图连接双电池回路：$\\mathcal E_1=24\\,\\mathrm V,r_1=2\\,\\Omega,\\mathcal E_2=6\\,\\mathrm V,r_2=1\\,\\Omega$；$R_1=2\\,\\Omega,R_2=1\\,\\Omega,R_3=3\\,\\Omega$。以图示接地点为零电势，求电流、$a,b,c,d$ 点电势及两个电池正极减负极的端电压；再将电池 2 反接，重复计算。",
+      "check": "输入原接法中电池 2 正极减负极的端电压数值，单位 V。",
+      "expected": "8",
+      "result": "原接法：$I=2\\,\\mathrm A$（逆时针），$(\\varphi_a,\\varphi_b,\\varphi_c,\\varphi_d)=(4,-16,-10,-2)\\,\\mathrm V$，$U_{ab}=20\\,\\mathrm V,U_{dc}=8\\,\\mathrm V$。反接：$I'=10/3\\,\\mathrm A$（逆时针），节点电势依次为 $(20/3,-32/3,-2/3,-10/3)\\,\\mathrm V$，$U'_{ab}=52/3\\,\\mathrm V,U'_{cd}=8/3\\,\\mathrm V$。",
+      "judgment": {
+        "correct": "原接法中电池 2 充电，正极减负极的端电压为 $\\mathcal E_2+Ir_2$。",
+        "incorrect": "原接法中电池 2 的端电压为 $\\mathcal E_2-Ir_2$。",
+        "reason": "电流流入电池 2 的正极 d，故原接法为充电；反接后才为放电。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.3-21.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.3 · 作业六配套材料",
+        "identity": "7aa56e9722b855ed9b870d75bb8d83f5b63a11fcd45c08d286f01b1a3b18e0c9"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n按图连接双电池回路：$\\mathcal E_1=24\\,\\mathrm V,r_1=2\\,\\Omega,\\mathcal E_2=6\\,\\mathrm V,r_2=1\\,\\Omega$；$R_1=2\\,\\Omega,R_2=1\\,\\Omega,R_3=3\\,\\Omega$。以图示接地点为零电势，求电流、$a,b,c,d$ 点电势及两个电池正极减负极的端电压；再将电池 2 反接，重复计算。\n\n### 依据\n\n用基尔霍夫回路定律求电流，用电阻沿电流降势和电源极性逐段求节点电势。充电、放电分别使用对应的端电压关系。\n\n### 推导\n\n取题图中接地节点为电势零点，记 $\\varphi_g=0$。由电池符号的长极板为正极可知，原接法中 $\\mathcal E_1$ 的正极在 $a$ 侧，$\\mathcal E_2$ 的正极在 $d$ 侧。两电源反向串联。\n\n#### （1）原接法的电流\n\n沿实际电流方向（逆时针）列回路方程：\n\n$$\n\\mathcal E_1-\\mathcal E_2\n=I(R_1+R_2+R_3+r_1+r_2).\n$$\n\n代入数据：\n\n$$\nI=\\frac{24-6}{2+1+3+2+1}=2.0\\ \\mathrm A.\n$$\n\n电流方向为逆时针：上支路由 $d\\to c\\to b\\to a$，下支路由左向右。\n\n#### （2）各点电势\n\n通过 $R_1$ 的电流由 $a$ 流向接地点，因此\n\n$$\n\\varphi_a=IR_1=2.0\\times2.0=4.0\\ \\mathrm V.\n$$\n\n通过 $R_2$ 的电流由接地点流向 $d$，因此\n\n$$\n\\varphi_d=-IR_2=-2.0\\times1.0=-2.0\\ \\mathrm V.\n$$\n\n电池 1 放电，其正、负极分别为 $a,b$，故\n\n$$\nU_{ab}=\\varphi_a-\\varphi_b=\\mathcal E_1-Ir_1=24-2.0\\times2.0=20.0\\ \\mathrm V,\n$$\n\n$$\n\\varphi_b=4.0-20.0=-16.0\\ \\mathrm V.\n$$\n\n电阻 $R_3$ 中电流由 $c$ 流向 $b$，所以\n\n$$\n\\varphi_c-\\varphi_b=IR_3=2.0\\times3.0=6.0\\ \\mathrm V,\n$$\n\n$$\n\\varphi_c=-16.0+6.0=-10.0\\ \\mathrm V.\n$$\n\n因此\n\n$$\n\\boxed{\\varphi_a=4.0\\ \\mathrm V,\\quad\\varphi_b=-16.0\\ \\mathrm V,\\quad\n\\varphi_c=-10.0\\ \\mathrm V,\\quad\\varphi_d=-2.0\\ \\mathrm V.}\n$$\n\n#### （3）两个电池的路端电压\n\n电池 1 放电：\n\n$$\nU_{1}=U_{ab}=\\mathcal E_1-Ir_1=20.0\\ \\mathrm V.\n$$\n\n电池 2 的电流进入其正极 $d$，处于充电状态：\n\n$$\nU_{2}=U_{dc}=\\mathcal E_2+Ir_2=6.0+2.0\\times1.0=8.0\\ \\mathrm V.\n$$\n\n#### （4）将 6.0 V 电池反向连接\n\n反接后两电池的电动势在回路中同向相助，仍取逆时针为正方向：\n\n$$\nI'=\\frac{\\mathcal E_1+\\mathcal E_2}{R_1+R_2+R_3+r_1+r_2}\n=\\frac{24+6}{9}=\\frac{10}{3}\\ \\mathrm A.\n$$\n\n以同一接地点为零电势：\n\n$$\n\\varphi'_a=I'R_1=\\frac{10}{3}\\times2=\\frac{20}{3}\\ \\mathrm V,\n$$\n\n$$\n\\varphi'_d=-I'R_2=-\\frac{10}{3}\\ \\mathrm V.\n$$\n\n电池 1 仍放电：\n\n$$\nU'_{ab}=\\mathcal E_1-I'r_1=24-\\frac{20}{3}=\\frac{52}{3}\\ \\mathrm V,\n$$\n\n$$\n\\varphi'_b=\\varphi'_a-U'_{ab}=-\\frac{32}{3}\\ \\mathrm V.\n$$\n\n由 $R_3$ 上的电压降：\n\n$$\n\\varphi'_c-\\varphi'_b=I'R_3=\\frac{10}{3}\\times3=10\\ \\mathrm V,\n$$\n\n$$\n\\varphi'_c=-\\frac{2}{3}\\ \\mathrm V.\n$$\n\n反接后的电池 2 正极在 $c$，负极在 $d$，且处于放电状态：\n\n$$\nU'_{cd}=\\mathcal E_2-I'r_2=6-\\frac{10}{3}=\\frac{8}{3}\\ \\mathrm V.\n$$\n\n**答案汇总：**\n\n| 物理量 | 原接法 | 6.0 V 电池反接 |\n|---|---:|---:|\n| 回路电流 | $2.00\\ \\mathrm A$，逆时针 | $\\frac{10}{3}\\ \\mathrm A$，逆时针 |\n| $\\varphi_a$ | $4.00\\ \\mathrm V$ | $\\frac{20}{3}\\ \\mathrm V$ |\n| $\\varphi_b$ | $-16.0\\ \\mathrm V$ | $-\\frac{32}{3}\\ \\mathrm V$ |\n| $\\varphi_c$ | $-10.0\\ \\mathrm V$ | $-\\frac{2}{3}\\ \\mathrm V$ |\n| $\\varphi_d$ | $-2.00\\ \\mathrm V$ | $-\\frac{10}{3}\\ \\mathrm V$ |\n| 24 V 电池端电压（正极减负极） | $U_{ab}=20.0\\ \\mathrm V$ | $U'_{ab}=\\frac{52}{3}\\ \\mathrm V$ |\n| 6 V 电池端电压（正极减负极） | $U_{dc}=8.00\\ \\mathrm V$ | $U'_{cd}=\\frac{8}{3}\\ \\mathrm V$ |\n\n### 结果\n\n原接法：$I=2\\,\\mathrm A$（逆时针），$(\\varphi_a,\\varphi_b,\\varphi_c,\\varphi_d)=(4,-16,-10,-2)\\,\\mathrm V$，$U_{ab}=20\\,\\mathrm V,U_{dc}=8\\,\\mathrm V$。反接：$I'=10/3\\,\\mathrm A$（逆时针），节点电势依次为 $(20/3,-32/3,-2/3,-10/3)\\,\\mathrm V$，$U'_{ab}=52/3\\,\\mathrm V,U'_{cd}=8/3\\,\\mathrm V$。\n\n### 阅卷要点\n\n端电压必须按各电池的正、负极定义。原接法中 6 V 电池被充电，故用 $\\mathcal E+Ir$；反接后它放电，改用 $\\mathcal E-Ir$。"
+        }
+      ]
+    },
+    {
+      "id": "3.3-22",
+      "title": "开路端点与电势差",
+      "tags": [
+        "开路",
+        "节点电势",
+        "电势差"
+      ],
+      "prompt": "图中三个理想电源满足 $\\mathcal E_1=12\\,\\mathrm V$、$\\mathcal E_2=\\mathcal E_3=6\\,\\mathrm V$，三个电阻均为 $3\\,\\Omega$。端点 $a$ 保持开路，求 $U_{ab},U_{ac},U_{bc}$，约定 $U_{xy}=\\varphi_x-\\varphi_y$。",
+      "check": "输入 Uac 的有符号数值，单位 V。",
+      "expected": "-12",
+      "result": "$U_{ab}=-3\\,\\mathrm V$，$U_{ac}=-12\\,\\mathrm V$，$U_{bc}=-9\\,\\mathrm V$。",
+      "judgment": {
+        "correct": "开路支路电流为零，$R_3$ 上电压降为零。",
+        "incorrect": "开路端点 a 的电势必为零。",
+        "reason": "零电流只使电阻压降为零，电源仍可使开路端具有非零电势。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.3-22.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.3 · 作业六配套材料",
+        "identity": "782344f0e205880460f6f4e68619dd64e219e6af8556ee0d28016459db123b12"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n图中三个理想电源满足 $\\mathcal E_1=12\\,\\mathrm V$、$\\mathcal E_2=\\mathcal E_3=6\\,\\mathrm V$，三个电阻均为 $3\\,\\Omega$。端点 $a$ 保持开路，求 $U_{ab},U_{ac},U_{bc}$，约定 $U_{xy}=\\varphi_x-\\varphi_y$。\n\n### 依据\n\n开路支路电流为零。其余闭合回路服从回路定律；按所选公共节点计算各点电势，再按下标顺序相减。\n\n### 推导\n\n令左侧公共导线节点为参考点 $L$，取 $\\varphi_L=0$。由图可读出：$\\mathcal E_2$ 正极在右侧，$\\mathcal E_1$ 正极在右侧，$\\mathcal E_3$ 正极在左侧。\n\n上支路末端 $a$ 开路，因此该支路电流为零，$R_3$ 上无电压降。于是\n\n$$\n\\varphi_a=\\varphi_L-\\mathcal E_3=-6.0\\ \\mathrm V.\n$$\n\n下方电源 $\\mathcal E_2$ 直接确定右下节点电势：\n\n$$\n\\varphi_c-\\varphi_L=\\mathcal E_2,\n\\qquad \\varphi_c=6.0\\ \\mathrm V.\n$$\n\n中间支路与右侧支路构成闭合回路，电流由左侧节点流向 $c$。列回路方程：\n\n$$\n\\mathcal E_1-I(R_1+R_2)=\\mathcal E_2,\n$$\n\n$$\nI=\\frac{12.0-6.0}{3.0+3.0}=1.0\\ \\mathrm A.\n$$\n\n电流通过 $R_2$ 从左向右流动，故\n\n$$\n\\varphi_b=\\varphi_L-IR_2=0-1.0\\times3.0=-3.0\\ \\mathrm V.\n$$\n\n按 $U_{xy}=\\varphi_x-\\varphi_y$：\n\n$$\nU_{ab}=(-6.0)-(-3.0)=-3.0\\ \\mathrm V,\n$$\n\n$$\nU_{ac}=(-6.0)-(6.0)=-12.0\\ \\mathrm V,\n$$\n\n$$\nU_{bc}=(-3.0)-(6.0)=-9.0\\ \\mathrm V.\n$$\n\n**答案：** $\\boxed{U_{ab}=-3.0\\ \\mathrm V,\\quad U_{ac}=-12.0\\ \\mathrm V,\\quad U_{bc}=-9.0\\ \\mathrm V}$。\n\n### 结果\n\n$U_{ab}=-3\\,\\mathrm V$，$U_{ac}=-12\\,\\mathrm V$，$U_{bc}=-9\\,\\mathrm V$。\n\n### 阅卷要点\n\n开路支路电流为零，因此串联电阻上电压降为零；计算电势差时必须坚持 $U_{ab}=\\varphi_a-\\varphi_b$，不能把下标顺序颠倒。"
+        }
+      ]
+    },
+    {
+      "id": "3.4-1",
+      "title": "两电源节点法求电阻电流",
+      "tags": [
+        "节点电势",
+        "基尔霍夫定律",
+        "电源极性"
+      ],
+      "prompt": "图示电路中 $\\mathcal E_1=1.5\\,\\mathrm V,\\mathcal E_2=1.0\\,\\mathrm V$，$R_1=50\\,\\Omega,R_2=80\\,\\Omega,R=10\\,\\Omega$，电源内阻忽略。两电源的长极板均在上方。求通过中央电阻 $R$ 的电流大小与方向。",
+      "check": "输入中央电阻向下电流的精确分数，单位 A，写成 17/530。",
+      "expected": "17/530",
+      "result": "$V=17/53\\,\\mathrm V$，$I_R=17/530\\,\\mathrm A\\simeq32.1\\,\\mathrm{mA}$，由上方节点流向下方公共导线。",
+      "judgment": {
+        "correct": "以底边为零电势，两电源上端分别为 $+1.5\\,\\mathrm V$ 和 $+1.0\\,\\mathrm V$。",
+        "incorrect": "以底边为零电势，右侧电源上端为 $-1.0\\,\\mathrm V$。",
+        "reason": "原题图中两电源上方均为长极板，长极板为正极。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.4-1.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.4 · 作业六配套材料",
+        "identity": "c9f11d7e6555b3d8eed2c5a5e84ddc4badc3e0016586f6aead2f173999e0485c"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n图示电路中 $\\mathcal E_1=1.5\\,\\mathrm V,\\mathcal E_2=1.0\\,\\mathrm V$，$R_1=50\\,\\Omega,R_2=80\\,\\Omega,R=10\\,\\Omega$，电源内阻忽略。两电源的长极板均在上方。求通过中央电阻 $R$ 的电流大小与方向。\n\n### 依据\n\n以底边为零电势，由长极板确定电源正极，再对中央节点列流出电流代数和为零的方程。\n\n### 推导\n\n以底边为零电势。两电源上方均为长极板，故左右上端电势分别为 $+1.5\\,\\mathrm V$、$+1.0\\,\\mathrm V$。设中央节点电势为 $V$，统一以流出节点为正：\n\n$$\n\\frac{V-1.5}{50}+\\frac{V-1.0}{80}+\\frac{V}{10}=0.\n$$\n\n乘以 $400\\,\\Omega$ 并整理：\n\n$$\n(8+5+40)V=12+5.\n$$\n\n$$\n53V=17\\,\\mathrm V.\n$$\n\n因此\n\n$$\nV=\\frac{17}{53}\\,\\mathrm V.\n$$\n\n$$\nI_R=\\frac{V}{R}=\\frac{17}{530}\\,\\mathrm A.\n$$\n\n$$\nI_R\\simeq32.1\\,\\mathrm{mA}.\n$$\n\n$V>0$，故中央电阻中电流向下。校验节点电流：左支路流入 $25/1060\\,\\mathrm A$，右支路流入 $9/1060\\,\\mathrm A$，合计 $34/1060=17/530\\,\\mathrm A$，等于中央支路流出电流。\n\n### 结果\n\n$V=17/53\\,\\mathrm V$，$I_R=17/530\\,\\mathrm A\\simeq32.1\\,\\mathrm{mA}$，由上方节点流向下方公共导线。\n\n### 阅卷要点\n\n由长极板核对两个电源的正极；两电源上端均为正电势；节点方程的两个电源项均取相应正值；报出向下电流及单位。"
+        }
+      ]
+    },
+    {
+      "id": "3.4-2",
+      "title": "三支路并联电源端电压",
+      "tags": [
+        "并联支路",
+        "基尔霍夫定律",
+        "电势差"
+      ],
+      "prompt": "三条支路连接在 $a,b$ 之间。$\\mathcal E_1=3.0\\,\\mathrm V,\\mathcal E_2=1.5\\,\\mathrm V,\\mathcal E_3=2.2\\,\\mathrm V$，支路总电阻（已含内阻）分别为 $1.5,2.0,1.4\\,\\Omega$。电源 1、2 的正极朝向 b，电源 3 的正极朝向 a。求 $U_{ab}$。",
+      "check": "输入 Uab 的精确分数，单位 V，写成 -99/158。",
+      "expected": "-99/158",
+      "result": "$U_{ab}=-99/158\\,\\mathrm V\\simeq-0.627\\,\\mathrm V$。以 a 到 b 为正，三支路电流分别为 $125/79,69/158,-319/158\\,\\mathrm A$。",
+      "judgment": {
+        "correct": "统一取 a 到 b 为正，三支路电流的代数和为零。",
+        "incorrect": "三个并联电源的端电压等于电动势的算术平均。",
+        "reason": "节点方程按各支路电阻和电源极性加权，不能直接取电动势的算术平均。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.4-2.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.4 · 作业六配套材料",
+        "identity": "87e4dd0faf09df76cd333d4bb6c86c228ba3e4d80041b151c909983237cceb72"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n三条支路连接在 $a,b$ 之间。$\\mathcal E_1=3.0\\,\\mathrm V,\\mathcal E_2=1.5\\,\\mathrm V,\\mathcal E_3=2.2\\,\\mathrm V$，支路总电阻（已含内阻）分别为 $1.5,2.0,1.4\\,\\Omega$。电源 1、2 的正极朝向 b，电源 3 的正极朝向 a。求 $U_{ab}$。\n\n### 依据\n\n统一支路电流方向，逐支路列含电源的欧姆定律，再用节点电流代数和为零求公共端电压。\n\n### 推导\n\n三条支路并联于节点 $a,b$ 之间。按图中电池极性，$\\mathcal E_1$、$\\mathcal E_2$ 的正极均在下端 $b$ 侧，$\\mathcal E_3$ 的正极在上端 $a$ 侧。设\n\n$$\nU=U_{ab}=\\varphi_a-\\varphi_b,\n$$\n\n并统一假设三支路电流均由 $a$ 流向 $b$。\n\n由各支路欧姆定律：\n\n$$\nI_1=\\frac{U+\\mathcal E_1}{R_1},\\qquad\nI_2=\\frac{U+\\mathcal E_2}{R_2},\\qquad\nI_3=\\frac{U-\\mathcal E_3}{R_3}.\n$$\n\n节点 $a$ 处没有外接支路，故\n\n$$\nI_1+I_2+I_3=0.\n$$\n\n代入数值：\n\n$$\n\\frac{U+3.0}{1.5}+\\frac{U+1.5}{2.0}+\\frac{U-2.2}{1.4}=0.\n$$\n\n整理：\n\n$$\n\\left(\\frac{1}{1.5}+\\frac{1}{2.0}+\\frac{1}{1.4}\\right)U\n+\\frac{3.0}{1.5}+\\frac{1.5}{2.0}-\\frac{2.2}{1.4}=0,\n$$\n\n$$\nU=-\\frac{99}{158}\\ \\mathrm V\\approx-0.627\\ \\mathrm V.\n$$\n\n负号说明 $\\varphi_a<\\varphi_b$，即 $b$ 点电势比 $a$ 点高约 $0.627\\ \\mathrm V$。\n\n**答案：** $\\boxed{U_{ab}=-0.627\\ \\mathrm V}$。\n\n**校验：** 按假设方向计算，$I_1=125/79\\approx1.582\\ \\mathrm A$，$I_2=69/158\\approx0.437\\ \\mathrm A$，$I_3=-319/158\\approx-2.019\\ \\mathrm A$，三者代数和为零。\n\n### 结果\n\n$U_{ab}=-99/158\\,\\mathrm V\\simeq-0.627\\,\\mathrm V$。以 a 到 b 为正，三支路电流分别为 $125/79,69/158,-319/158\\,\\mathrm A$。\n\n### 阅卷要点\n\n三支路电流必须采用同一参考方向；电源正极在上、下的支路，电势升降符号不同。不要把三支路电动势直接作代数平均。"
+        }
+      ]
+    },
+    {
+      "id": "3.4-3",
+      "title": "开路电压与短路支路电流",
+      "tags": [
+        "开路",
+        "短路",
+        "基尔霍夫定律"
+      ],
+      "prompt": "图中 $\\mathcal E_1=12\\,\\mathrm V,\\mathcal E_2=9\\,\\mathrm V,\\mathcal E_3=8\\,\\mathrm V$，三个内阻均为 $1\\,\\Omega$；$R_1=R_3=R_4=R_5=2\\,\\Omega,R_2=3\\,\\Omega$。三个电源的正极均在左。求 a、b 断开时的 $U_{ab}$；再求 a、b 短接时流经电源 2 的电流及方向。",
+      "check": "输入短接后电源 2 由左向右电流的精确分数，单位 A，写成 2/13。",
+      "expected": "2/13",
+      "result": "开路：$U_{ab}=1.0\\,\\mathrm V$。短路：$I_2=2/13\\,\\mathrm A\\simeq0.154\\,\\mathrm A$，由 b 向右，电源 2 充电。",
+      "judgment": {
+        "correct": "a、b 短接后可合并为同一节点，中间支路仍有电流。",
+        "incorrect": "a、b 短接后中间支路电流必为零。",
+        "reason": "短接只使 a、b 等电势，中间支路还包含电源和电阻，其电流由全电路共同决定。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.4-3.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.4 · 作业六配套材料",
+        "identity": "cf30ac1524af1f0b9130aac5f0293fd5c36ad3cc43da9bcced7165033f8dc4a6"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n图中 $\\mathcal E_1=12\\,\\mathrm V,\\mathcal E_2=9\\,\\mathrm V,\\mathcal E_3=8\\,\\mathrm V$，三个内阻均为 $1\\,\\Omega$；$R_1=R_3=R_4=R_5=2\\,\\Omega,R_2=3\\,\\Omega$。三个电源的正极均在左。求 a、b 断开时的 $U_{ab}$；再求 a、b 短接时流经电源 2 的电流及方向。\n\n### 依据\n\n开路时中支路电流为零，先解外回路。短路时合并 a、b，用三并联支路的节点电流方程求解。\n\n### 推导\n\n记右侧中间节点为 $x$。由图中长极板判断，三个电源的正极均在左侧。\n\n#### （1）$a,b$ 断开时\n\n中间支路开路，电流为零。外侧回路中只有 $\\mathcal E_1$ 与 $\\mathcal E_3$ 共同作用。两电源反向，外回路总电阻为\n\n$$\nR_{\\rm out}=R_1+R_3+R_4+R_5+r_1+r_3\n=2+2+2+2+1+1=10\\ \\Omega.\n$$\n\n外回路电流\n\n$$\nI_0=\\frac{\\mathcal E_1-\\mathcal E_3}{R_{\\rm out}}\n=\\frac{12-8}{10}=0.40\\ \\mathrm A,\n$$\n\n方向为逆时针。沿下支路从 $a$ 到 $x$ 计算电势降：\n\n$$\n\\varphi_a-\\varphi_x=I_0(R_3+r_3+R_4)+\\mathcal E_3\n=0.40(2+1+2)+8=10\\ \\mathrm V.\n$$\n\n中间支路无电流，$r_2$ 和 $R_2$ 上均无电压降，所以\n\n$$\n\\varphi_b-\\varphi_x=\\mathcal E_2=9\\ \\mathrm V.\n$$\n\n故\n\n$$\nU_{ab}=\\varphi_a-\\varphi_b=10-9=1.0\\ \\mathrm V.\n$$\n\n#### （2）$a,b$ 短路时\n\n短路使 $a,b$ 等电势。此时外侧上支路、中间支路、下支路构成三个并联支路，均连接在节点 $a=b$ 与节点 $x$ 之间。令 $U=\\varphi_{a=b}-\\varphi_x$，并规定各支路电流由左向右为正。\n\n各支路总电阻分别为\n\n$$\nR_{\\text{上}}=R_1+r_1+R_5=5\\ \\Omega,\n$$\n\n$$\nR_{\\text{中}}=R_2+r_2=4\\ \\Omega,\n\\qquad\nR_{\\text{下}}=R_3+r_3+R_4=5\\ \\Omega.\n$$\n\n按电源正极方向列支路方程：\n\n$$\nI_1=\\frac{U-12}{5},\\qquad\nI_2=\\frac{U-9}{4},\\qquad\nI_3=\\frac{U-8}{5}.\n$$\n\n由节点电流定律：\n\n$$\n\\frac{U-12}{5}+\\frac{U-9}{4}+\\frac{U-8}{5}=0,\n$$\n\n$$\nU=\\frac{125}{13}\\ \\mathrm V.\n$$\n\n通过 $\\mathcal E_2$ 的电流为\n\n$$\nI_2=\\frac{U-\\mathcal E_2}{R_2+r_2}\n=\\frac{125/13-9}{4}=\\frac{2}{13}\\ \\mathrm A\n\\approx0.154\\ \\mathrm A.\n$$\n\n该结果为正，说明电流确实由左向右通过中间支路，即从 $\\mathcal E_2$ 的正极流向负极，电源 2 处于充电状态。\n\n**答案：** $\\boxed{U_{ab}=1.0\\ \\mathrm V}$；短路时 $\\boxed{I_{\\mathcal E_2}=0.154\\ \\mathrm A}$，方向由 $b$ 向右，电源 2 被充电。\n\n### 结果\n\n开路：$U_{ab}=1.0\\,\\mathrm V$。短路：$I_2=2/13\\,\\mathrm A\\simeq0.154\\,\\mathrm A$，由 b 向右，电源 2 充电。\n\n### 阅卷要点\n\n开路时中间支路电流为零；短路时应把 $a,b$ 合并为同一节点，再把电路视为三个并联支路。电流方向必须由计算结果的正负判断。"
+        }
+      ]
+    },
+    {
+      "id": "3.4-4",
+      "title": "并联电源等效与输出功率",
+      "tags": [
+        "等效电源",
+        "电源功率",
+        "内阻"
+      ],
+      "prompt": "图中 $\\mathcal E_1=1.0\\,\\mathrm V,\\mathcal E_2=2.0\\,\\mathrm V,\\mathcal E_3=3.0\\,\\mathrm V$，三个内阻均为 $1.0\\,\\Omega$，$R_1=1.0\\,\\Omega,R_2=3.0\\,\\Omega$。电源 1、2 正极朝左，电源 3 正极朝右。求流经电源 3 的电流、$R_2$ 耗散功率和电源 3 对外输出功率。",
+      "check": "输入电源 3 对外输出功率的精确分数，单位 W，写成 38/49。",
+      "expected": "38/49",
+      "result": "$I_3=2/7\\,\\mathrm A$（电源内部由左向右），$P_{R_2}=12/49\\,\\mathrm W$，$P_{3,\\mathrm{out}}=38/49\\,\\mathrm W$。",
+      "judgment": {
+        "correct": "电源对外供给功率为 $UI=(\\mathcal E-Ir)I$。",
+        "incorrect": "电源对外供给功率总等于 $\\mathcal E I$。",
+        "reason": "电动势功率还包含内阻热损耗，对外输出功率需扣除该损耗。"
+      },
+      "categoryId": "3",
+      "figure": "figures/circuit-3.4-4.svg",
+      "source": {
+        "section": "作业六 · 恒定电流与电路",
+        "page": "第三章 §3.4 · 作业六配套材料",
+        "identity": "83fa446f2f6ea6576007493b9192206a3e5b1daf4314b3cc0f02115750edc02b"
+      },
+      "variants": [
+        {
+          "id": "common",
+          "revision": 1,
+          "solution": "### 已知与求解\n\n图中 $\\mathcal E_1=1.0\\,\\mathrm V,\\mathcal E_2=2.0\\,\\mathrm V,\\mathcal E_3=3.0\\,\\mathrm V$，三个内阻均为 $1.0\\,\\Omega$，$R_1=1.0\\,\\Omega,R_2=3.0\\,\\Omega$。电源 1、2 正极朝左，电源 3 正极朝右。求流经电源 3 的电流、$R_2$ 耗散功率和电源 3 对外输出功率。\n\n### 依据\n\n并联电源按电导加权等效，内阻并联；对外输出功率按端电压乘电流计算，电阻功率按电流平方乘电阻计算。\n\n### 推导\n\n先将左侧由电源 1 和电源 2 组成的并联电源网络化为一个等效电源。两个支路的总电阻为\n\n$$\nR_{1\\rm b}=R_1+r_1=2\\ \\Omega,\\qquad R_{2\\rm b}=r_2=1\\ \\Omega.\n$$\n\n两电源正极均在左侧，故并联等效电动势为\n\n$$\n\\mathcal E_{\\rm eq}\n=\\frac{\\mathcal E_1/R_{1\\rm b}+\\mathcal E_2/R_{2\\rm b}}\n{1/R_{1\\rm b}+1/R_{2\\rm b}}\n=\\frac{1/2+2/1}{1/2+1}=\\frac{5}{3}\\ \\mathrm V.\n$$\n\n等效内阻为\n\n$$\nr_{\\rm eq}=R_{1\\rm b}\\parallel R_{2\\rm b}\n=\\frac{2\\times1}{2+1}=\\frac{2}{3}\\ \\Omega.\n$$\n\n电源 3 的正极在右侧，与左侧等效电源反向。整个回路的合电动势为\n\n$$\n\\mathcal E_3-\\mathcal E_{\\rm eq}=3-\\frac{5}{3}=\\frac{4}{3}\\ \\mathrm V,\n$$\n\n总电阻为\n\n$$\nR_{\\text{总}}=R_2+r_3+r_{\\rm eq}\n=3+1+\\frac{2}{3}=\\frac{14}{3}\\ \\Omega.\n$$\n\n因此电源 3 的电流\n\n$$\nI_3=\\frac{\\mathcal E_3-\\mathcal E_{\\rm eq}}{R_{\\text{总}}}\n=\\frac{4/3}{14/3}=\\frac{2}{7}\\ \\mathrm A.\n$$\n\n电流通过电源 3 时由其负极流向正极（图中由左向右），电源 3 对外放电。\n\n#### （2）电阻 $R_2$ 的功率\n\n$$\nP_{R_2}=I_3^2R_2\n=\\left(\\frac{2}{7}\\right)^2\\times3\n=\\frac{12}{49}\\ \\mathrm W\n\\approx0.245\\ \\mathrm W.\n$$\n\n#### （3）电源 3 对外供给的功率\n\n放电时电源 3 的端电压为\n\n$$\nU_3=\\mathcal E_3-I_3r_3\n=3-\\frac{2}{7}=\\frac{19}{7}\\ \\mathrm V.\n$$\n\n对外输出功率应取端电压与电流的乘积：\n\n$$\nP_{3,\\rm out}=U_3I_3\n=\\frac{19}{7}\\times\\frac{2}{7}\n=\\frac{38}{49}\\ \\mathrm W\n\\approx0.776\\ \\mathrm W.\n$$\n\n（校验：电源 3 的电动势功率为 $\\mathcal E_3I_3=6/7\\ \\mathrm W$，内阻损耗为 $I_3^2r_3=4/49\\ \\mathrm W$，两者之差正好为 $38/49\\ \\mathrm W$。）\n\n**答案：** $\\boxed{I_3=0.286\\ \\mathrm A}$（由左向右，通过电源内部由负极到正极）；$\\boxed{P_{R_2}=0.245\\ \\mathrm W}$；$\\boxed{P_{3,\\rm out}=0.776\\ \\mathrm W}$。\n\n### 结果\n\n$I_3=2/7\\,\\mathrm A$（电源内部由左向右），$P_{R_2}=12/49\\,\\mathrm W$，$P_{3,\\mathrm{out}}=38/49\\,\\mathrm W$。\n\n### 阅卷要点\n\n并联电源等效时，等效电动势按电导加权，等效内阻取并联值。电源对外供给功率是 $UI$，不是直接写成 $\\mathcal E I$；后者还包含内阻损耗。"
         }
       ]
     }

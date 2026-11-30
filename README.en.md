@@ -2,13 +2,13 @@
 
 ![Electrostatics Practice concept illustration with blue concentric layers](docs/assets/hero-en.png)
 
-**Practice setting up and writing complete electrostatics derivations, from fields and flux to potentials and capacitance.**
+**Practice complete derivations, from electrostatic fields to steady currents and circuits.**
 
 [GitHub Pages entry](https://yuxuan6426.github.io/ElectromagnetismDrill/) · [Sources and maintenance](docs/workspace.md) · [中文](README.md)
 
-ElectromagnetismDrill combines 19 exercises from five homework sets. Find exercises by number or topic, compare your work with the derivation, and revisit mistakes in later sessions. Desktop and mobile use the same bank. The exercise interface and derivations are in Chinese.
+ElectromagnetismDrill combines 26 exercises from six homework sets. Find exercises by number or topic, compare your work with the derivation, and revisit mistakes in later sessions. Desktop and mobile use the same bank. The exercise interface and derivations are in Chinese.
 
-![Desktop overview with five homework groups](docs/assets/overview.png)
+![Desktop overview with six homework groups](docs/assets/overview.png)
 
 | Set | Exercises | Topics |
 | --- | ---: | --- |
@@ -17,6 +17,7 @@ ElectromagnetismDrill combines 19 exercises from five homework sets. Find exerci
 | 3 | 3 | Electrostatic work, piecewise potentials and potential differences |
 | 4 | 3 | Shielding, grounding and coaxial conductors |
 | 5 | 5 | Electric displacement, polarization and capacitance |
+| 6 | 7 | Electromotive force, node potentials, Kirchhoff’s laws and source power |
 
 ## Practice modes
 
@@ -31,6 +32,8 @@ Solutions follow five steps: givens and goal, governing principle, derivation, r
 <img src="docs/assets/mobile-solution.png" width="390" alt="Worked solution on a phone with arrows above vector symbols">
 
 ## Progress and backups
+
+The original 19-exercise bank upgrades automatically to 26 exercises, retaining practice history and unfinished drafts.
 
 Drafts, attempts and review schedules are saved in your browser. Export a full JSON backup from Settings & Data before switching browsers or devices or clearing your browser data. Quick input checks the specified notation. Use the worked solution to self-assess equivalent expressions and complete derivations.
 

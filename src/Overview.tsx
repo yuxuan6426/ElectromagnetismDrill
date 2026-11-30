@@ -6,6 +6,7 @@ const descriptions: Record<string, string> = {
   "1.4": "静电力做功、分段电势与电势差。",
   "2.1": "导体屏蔽、接地和同轴传输线。",
   "2.3": "电位移、极化与电容。",
+  "3": "电动势、节点电势、基尔霍夫定律与电源功率。",
 };
 export function Overview({
   state,
@@ -24,7 +25,7 @@ export function Overview({
     <>
       <div className="page-heading">
         <h1>电磁学考前训练</h1>
-        <p>从场强、通量到电势与电容，练习规范列式和完整推导。</p>
+        <p>从静电场到恒定电流与电路，练习规范列式和完整推导。</p>
         <div className="heading-meta">
           {state.bank.categories.length} 个模块 <span>/</span> {t.total} 道题
         </div>

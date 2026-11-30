@@ -160,14 +160,12 @@ export const initial = (): State => ({
 });
 export const STORAGE = "electromagnetismdrill.v1";
 export function restoreState(saved: State): State {
-  const bundled =
-    saved.bank.questions.length === bank.questions.length &&
-    saved.bank.questions.every((q) =>
-      bank.questions.some(
-        (fresh) =>
-          fresh.id === q.id && fresh.source.identity === q.source.identity,
-      ),
-    );
+  const bundled = saved.bank.questions.every((q) =>
+    bank.questions.some(
+      (fresh) =>
+        fresh.id === q.id && fresh.source.identity === q.source.identity,
+    ),
+  );
   return bundled && saved.bank.bankVersion < bank.bankVersion
     ? upgradeBank(saved, bank)
     : saved;
