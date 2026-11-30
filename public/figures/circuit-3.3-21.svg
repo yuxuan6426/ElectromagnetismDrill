@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-labelledby="title"><title id="title">两电池单回路与接地参考点，原接法</title><rect width="640" height="340" rx="8" fill="#fbfdff"/><g fill="none" stroke="#24384e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M90 95L148 95"/><g transform="translate(170 95)"><path d="M-22 0H-5M5 0H22M-5 -17V17M5 -8V8"/></g><text x="170" y="70" text-anchor="middle">ℰ₁, r₁</text><text x="155" y="123" text-anchor="middle">+</text><path d="M192 95L250 95"/><path d="M250 95L285.5 95"/><g transform="translate(317.5 95)"><path d="M-32 0H-20M20 0H32"/><rect x="-20" y="-7" width="40" height="14" fill="white"/></g><text x="317.5" y="80" text-anchor="middle">R₃</text><path d="M349.5 95L385 95"/><path d="M385 95L445.5 95"/><g transform="translate(467.5 95)"><path d="M-22 0H-5M5 0H22M-5 -8V8M5 -17V17"/></g><text x="467.5" y="70" text-anchor="middle">ℰ₂, r₂</text><text x="482.5" y="123" text-anchor="middle">+</text><path d="M489.5 95L550 95"/><path d="M90 95L90 260"/><path d="M550 95L550 260"/><path d="M90 260L173 260"/><g transform="translate(205 260)"><path d="M-32 0H-20M20 0H32"/><rect x="-20" y="-7" width="40" height="14" fill="white"/></g><text x="205" y="245" text-anchor="middle">R₁</text><path d="M237 260L320 260"/><path d="M320 260L403 260"/><g transform="translate(435 260)"><path d="M-32 0H-20M20 0H32"/><rect x="-20" y="-7" width="40" height="14" fill="white"/></g><text x="435" y="245" text-anchor="middle">R₂</text><path d="M467 260L550 260"/><path d="M320 260L320 275"/><path d="M305 275L335 275"/><path d="M310 281L330 281"/><path d="M315 287L325 287"/><circle cx="90" cy="95" r="3" fill="#24384e"/><text x="90" y="82" text-anchor="middle">a</text><circle cx="250" cy="95" r="3" fill="#24384e"/><text x="250" y="82" text-anchor="middle">b</text><circle cx="385" cy="95" r="3" fill="#24384e"/><text x="385" y="82" text-anchor="middle">c</text><circle cx="550" cy="95" r="3" fill="#24384e"/><text x="550" y="82" text-anchor="middle">d</text></g><style>text{font:17px system-ui,sans-serif;fill:#24384e;stroke:none}</style></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect x="0" y="0" width="1200" height="900" fill="#FFFFFF"/>
+<line x1="120" y1="220" x2="205" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="205" y1="220" x2="277.5" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="317.5" y1="220" x2="390" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="277.5" y1="174" x2="277.5" y2="266" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="317.5" y1="192" x2="317.5" y2="248" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="297.5" y="135" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="34" font-style="italic" font-weight="normal" text-anchor="middle">ℰ₁, r₁</text>
+<text x="277.5" y="292" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="32" font-style="normal" font-weight="bold" text-anchor="middle">+</text>
+<circle cx="390" cy="220" r="10" fill="#17324D" stroke="#17324D" stroke-width="5"/>
+<text x="390" y="170" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">b</text>
+<line x1="390" y1="220" x2="470" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="470" y="197" width="170" height="46" fill="#FFFFFF" stroke="#17324D" stroke-width="6"/>
+<text x="555" y="168" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">R₃</text>
+<line x1="640" y1="220" x2="760" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<circle cx="760" cy="220" r="10" fill="#17324D" stroke="#17324D" stroke-width="5"/>
+<text x="760" y="170" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">c</text>
+<line x1="760" y1="220" x2="860.0" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="900.0" y1="220" x2="1000" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="900.0" y1="174" x2="900.0" y2="266" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="860.0" y1="192" x2="860.0" y2="248" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="880.0" y="135" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="34" font-style="italic" font-weight="normal" text-anchor="middle">ℰ₂, r₂</text>
+<text x="900.0" y="292" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="32" font-style="normal" font-weight="bold" text-anchor="middle">+</text>
+<line x1="1000" y1="220" x2="1080" y2="220" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="1080" y="180" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">d</text>
+<text x="120" y="180" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">a</text>
+<line x1="120" y1="220" x2="120" y2="650" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="1080" y1="220" x2="1080" y2="650" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="120" y1="650" x2="255" y2="650" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="255" y="627" width="170" height="46" fill="#FFFFFF" stroke="#17324D" stroke-width="6"/>
+<text x="340" y="600" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">R₁</text>
+<line x1="425" y1="650" x2="600" y2="650" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<circle cx="600" cy="650" r="10" fill="#17324D" stroke="#17324D" stroke-width="5"/>
+<line x1="600" y1="650" x2="600" y2="705" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="600" y1="705" x2="600" y2="733" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="548" y1="733" x2="652" y2="733" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="566" y1="755" x2="634" y2="755" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="584" y1="777" x2="616" y2="777" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="600" y1="650" x2="775" y2="650" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="775" y="627" width="170" height="46" fill="#FFFFFF" stroke="#17324D" stroke-width="6"/>
+<text x="860" y="600" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="middle">R₂</text>
+<line x1="945" y1="650" x2="1080" y2="650" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>

@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-labelledby="title"><title id="title">三并联支路，电源一二正极向下，电源三正极向上</title><rect width="640" height="340" rx="8" fill="#fbfdff"/><g fill="none" stroke="#24384e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M115 60L465 60"/><path d="M115 290L465 290"/><path d="M115 60L115 88"/><g transform="translate(115 110) rotate(90)"><path d="M-22 0H-5M5 0H22M-5 -8V8M5 -17V17"/></g><text x="140" y="115" text-anchor="start">ℰ₁</text><text x="97" y="129" text-anchor="middle">+</text><path d="M115 132L115 160"/><path d="M115 160L115 193"/><g transform="translate(115 225) rotate(90)"><path d="M-32 0H-20M20 0H32"/><rect x="-20" y="-7" width="40" height="14" fill="white"/></g><text x="132" y="230" text-anchor="start">R₁</text><path d="M115 257L115 290"/><path d="M290 60L290 88"/><g transform="translate(290 110) rotate(90)"><path d="M-22 0H-5M5 0H22M-5 -8V8M5 -17V17"/></g><text x="315" y="115" text-anchor="start">ℰ₂</text><text x="272" y="129" text-anchor="middle">+</text><path d="M290 132L290 160"/><path d="M290 160L290 193"/><g transform="translate(290 225) rotate(90)"><path d="M-32 0H-20M20 0H32"/><rect x="-20" y="-7" width="40" height="14" fill="white"/></g><text x="307" y="230" text-anchor="start">R₂</text><path d="M290 257L290 290"/><path d="M465 60L465 85.5"/><g transform="translate(465 117.5) rotate(90)"><path d="M-32 0H-20M20 0H32"/><rect x="-20" y="-7" width="40" height="14" fill="white"/></g><text x="482" y="122.5" text-anchor="start">R₃</text><path d="M465 149.5L465 175"/><path d="M465 175L465 210.5"/><g transform="translate(465 232.5) rotate(90)"><path d="M-22 0H-5M5 0H22M-5 -17V17M5 -8V8"/></g><text x="490" y="237.5" text-anchor="start">ℰ₃</text><text x="447" y="224.5" text-anchor="middle">+</text><path d="M465 254.5L465 290"/><circle cx="290" cy="60" r="3" fill="#24384e"/><text x="290" y="47" text-anchor="middle">a</text><circle cx="290" cy="290" r="3" fill="#24384e"/><text x="290" y="277" text-anchor="middle">b</text></g><style>text{font:17px system-ui,sans-serif;fill:#24384e;stroke:none}</style></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect x="0" y="0" width="1200" height="900" fill="#FFFFFF"/>
+<line x1="210" y1="200" x2="990" y2="200" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="210" y1="700" x2="990" y2="700" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<circle cx="600" cy="200" r="10" fill="#17324D" stroke="#17324D" stroke-width="5"/>
+<circle cx="600" cy="700" r="10" fill="#17324D" stroke="#17324D" stroke-width="5"/>
+<text x="600" y="150" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="38" font-style="italic" font-weight="normal" text-anchor="middle">a</text>
+<text x="600" y="765" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="38" font-style="italic" font-weight="normal" text-anchor="middle">b</text>
+<line x1="260" y1="200" x2="260" y2="290.0" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="260" y1="330.0" x2="260" y2="420" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="214" y1="330.0" x2="306" y2="330.0" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="232" y1="290.0" x2="288" y2="290.0" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="332" y="341.0" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="32" font-style="normal" font-weight="bold" text-anchor="middle">+</text>
+<text x="180" y="330" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="34" font-style="italic" font-weight="normal" text-anchor="end">ℰ₁</text>
+<line x1="260" y1="420" x2="260" y2="434.0" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="237.0" y="434.0" width="46" height="132" fill="#FFFFFF" stroke="#17324D" stroke-width="6"/>
+<line x1="260" y1="566.0" x2="260" y2="700" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="185" y="515" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="end">R₁</text>
+<line x1="600" y1="200" x2="600" y2="290.0" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="600" y1="330.0" x2="600" y2="420" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="554" y1="330.0" x2="646" y2="330.0" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="572" y1="290.0" x2="628" y2="290.0" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="672" y="341.0" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="32" font-style="normal" font-weight="bold" text-anchor="middle">+</text>
+<text x="520" y="330" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="34" font-style="italic" font-weight="normal" text-anchor="end">ℰ₂</text>
+<line x1="600" y1="420" x2="600" y2="434.0" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="577.0" y="434.0" width="46" height="132" fill="#FFFFFF" stroke="#17324D" stroke-width="6"/>
+<line x1="600" y1="566.0" x2="600" y2="700" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="680" y="515" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="start">R₂</text>
+<line x1="940" y1="200" x2="940" y2="259.0" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="917.0" y="259.0" width="46" height="132" fill="#FFFFFF" stroke="#17324D" stroke-width="6"/>
+<line x1="940" y1="391.0" x2="940" y2="450" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="1010" y="340" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="36" font-style="italic" font-weight="normal" text-anchor="start">R₃</text>
+<line x1="940" y1="450" x2="940" y2="555.0" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="940" y1="595.0" x2="940" y2="700" stroke="#17324D" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="894" y1="555.0" x2="986" y2="555.0" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<line x1="912" y1="595.0" x2="968" y2="595.0" stroke="#17324D" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<text x="1012" y="566.0" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="32" font-style="normal" font-weight="bold" text-anchor="middle">+</text>
+<text x="1020" y="590" fill="#17324D" font-family="Times New Roman, STIX Two Text, 'AR PL SungtiL GB', serif" font-size="34" font-style="italic" font-weight="normal" text-anchor="start">ℰ₃</text>
+</svg>

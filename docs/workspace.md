@@ -16,7 +16,7 @@
 1.4-16 引用 P39 的习题 1.3-3（两个同心球面）。1.2-11 在解答中分别定义距正线的坐标和相对中垂面的坐标。2.1-4 与 2.1-7 按 P84 思考题题意整理。
 
 1. 更新 [题面、检查项与题源](../sources/questions.json) 和对应的 [逐题解答](../sources/solutions/)。
-2. 示意图及曲线在 [作图脚本](../scripts/figures.mjs) 与 [电路图脚本](../scripts/circuits.mjs) 中维护。使用 `npm run figures` 生成 SVG。
+2. 使用 `npm run figures` 生成静电示意图及曲线。作业六的高清电路图是逐张按教材原图核对的矢量文件，可直接在 [图像目录](../public/figures/) 编辑 `circuit-*.svg`。
 3. 运行 `npm run bank` 更新应用题库，再执行 `npm run lint`、`npm test` 和 `npm run build`。
 4. [Pages 工作流](../.github/workflows/pages.yml) 检查生成文件一致性，再部署静态构建结果。
 

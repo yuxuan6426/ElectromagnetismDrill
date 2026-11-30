@@ -2,7 +2,6 @@ import { mkdir, writeFile } from "node:fs/promises";
 
 const folder = new URL("../public/figures/", import.meta.url);
 await mkdir(folder, { recursive: true });
-await import("./circuits.mjs");
 
 const navy = "#24384e";
 const blue = "#28649a";
